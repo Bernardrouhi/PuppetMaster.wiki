@@ -8,6 +8,6 @@ Welcome to PuppetMaster documentation, in here you can find information about pl
 
 This is the initial major release of the plugin.
 
-[Documentations](page)
+[Documentations](info)
 
 ---

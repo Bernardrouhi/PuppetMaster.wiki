@@ -1,4 +1,4 @@
-[<< Home Page](../Home)
+[<< Home Page](Home)
 - - -
 # PuppetMaster v1.0.0
 
@@ -102,4 +102,4 @@ here are some information about .pii file structure.
     - **command**: Commands to be executed on click (only use by "__button_node__" type).  
 - **background**: Raw information of background image.  
 
-[<< Home Page](../Home)
+[<< Home Page](Home)
