@@ -9,7 +9,6 @@ Here are the basic information and instruction for PuppetMaster v1.0.0
 - [Installation](#installation)
 - [Environment Variable](#environment-variable)
 - [Picker Interface Information (.pii)](#Picker-interface-information)
-- [Usage](./usage.md)
 
 - - -
 
