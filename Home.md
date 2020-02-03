@@ -4,10 +4,17 @@ Welcome to PuppetMaster documentation, in here you can find information about pl
 
 # Versions Changes
 
-## 1.0.0 (Maya 2018-2020)
+## 1.0.1 (Maya 2018-2020)
 
-This is the initial major release of the plugin.
+Bug fixed.
+
+##### Bugs Fixed
+- Fixed `.pii` version
 
 [Documentations](information)
 
----
+---  
+
+## 1.0.0 (Maya 2018-2020)
+
+This is the initial major release of the plugin.

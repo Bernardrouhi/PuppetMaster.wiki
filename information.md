@@ -1,8 +1,8 @@
 [<< Home Page](Home)
 - - -
-# PuppetMaster v1.0.0
+# PuppetMaster v1.0.1
 
-Here are the basic information and instruction for PuppetMaster v1.0.0
+Here are the basic information and instruction for PuppetMaster v1.0.1
 
 ## Contents
 - [Maya Stable Versions](#maya-stable-versions)
@@ -24,10 +24,10 @@ PuppetMaster tested on Maya listed blow:
 
 ## Requires
 - Maya  
-- jason 0.1.7+
+- jason-0.1.7+
 
 ## Installation  
-- Download the **"1.0.0"** zip file from *"release"* pages > *"Releases"* Tab.
+- Download the **"1.0.1"** zip file from *"release"* pages > *"Releases"* Tab.
 - Extract the zip file and copy the **"PuppetMaster"** folder and past it into Maya **"scripts"** folder `~/Documents/maya/[VERSION]/scripts/`.
 - Launch the Maya.
 - In **"Script Editor"** window **"python"** languge type:
